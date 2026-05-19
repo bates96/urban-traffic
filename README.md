@@ -34,7 +34,7 @@ El flujo de datos se compone de los siguientes elementos orquestados en Docker:
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com/TU_USUARIO/urban-traffic.git](https://github.com/TU_USUARIO/urban-traffic.git)
+   git clone https://github.com/<tu-usuario>/urban-traffic.git
    cd urban-traffic
 
 ## Evidencia del Sistema en Funcionamiento
